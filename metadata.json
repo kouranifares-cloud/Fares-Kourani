@@ -1,0 +1,8 @@
+{
+  "name": " الخبر في وسائل الإعلام",
+  "description": "موقع إخباري عربي احترافي يغطي أخبار مصر والسياسة والحوادث والاقتصاد والشؤون العربية والدولية والرياضة والمنوعات.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
